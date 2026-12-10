@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm Evelyn, a financial operations professional with over 14 years of banking experience in China.
+I'm Evelyn, a financial operations professional with over 14 years of experience in banking and financial services.
 
 My work has involved transaction reconciliation, payment processing, exception investigation, financial controls, and trust operations. I've also worked with internal banking systems, communicated business requirements to IT teams, and participated in system testing and process improvement.
 
