@@ -1,100 +1,61 @@
-# Digital Finance & Financial Systems Portfolio
+# Digital Finance & Financial Systems
 
-## Professional Overview
+## About Me
 
-I am a financial operations professional with over 14 years of banking and financial services experience, including transaction reconciliation, payment processing, exception management, financial controls, and operational risk management.
+I'm Evelyn, a financial operations professional with over 14 years of banking experience in China.
 
-My current professional development focuses on connecting traditional banking expertise with modern financial technology to address real-world financial business challenges.
+My work has involved transaction reconciliation, payment processing, exception investigation, financial controls, and trust operations. I've also worked with internal banking systems, communicated business requirements to IT teams, and participated in system testing and process improvement.
 
-## Portfolio Objective
+Throughout my banking career, I've seen how technology can improve the accuracy and efficiency of financial operations. I'm interested in exploring how modern financial systems and automation can help solve the operational problems that financial institutions face.
 
-This portfolio demonstrates a research-driven, business-focused approach to financial operations, payment modernization, financial systems transformation, and process automation.
+## About This Portfolio
 
-Each project is designed around documented industry challenges, employer requirements, financial controls, and practical technology solutions.
+I created this portfolio to connect my banking experience with the technical skills I'm developing.
 
-## Core Competencies
+Rather than building projects around programming exercises alone, I want to start with real financial industry problems, understand why they occur, and explore how technology and better financial controls can help address them.
 
-### Financial & Business Operations
+## Projects
 
-- Financial transaction reconciliation
-- Payment processing and settlement
-- Exception investigation and management
-- Financial controls and operational risk
-- Business requirements analysis
-- Process improvement
-- User acceptance testing (UAT)
-
-### Technology & Professional Development
-
-- Excel and Power Query
-- SQL — developing
-- Python automation — developing
-- APIs and JSON — developing
-- Financial systems transformation
-- U.S. payment infrastructure and programmable banking
-
-## Portfolio Projects
-
-### Project 01 — Payment Reconciliation & Exception Management
+### 01 — Payment Reconciliation & Exception Management
 
 **Status: In development**
 
-**Business challenge:** Payment processing discrepancies, missing transactions, duplicate records, inconsistent payment statuses, and unresolved operational exceptions.
+This project explores payment processing problems such as missing transactions, duplicate payments, amount discrepancies, and unresolved exceptions.
 
-**Objective:** Develop and test a repeatable reconciliation and exception management solution informed by real-world financial industry research and public data.
+I plan to use public financial industry research and simulated transaction records to develop and test a reconciliation workflow.
 
-| Version | Technology | Status |
+The project will be developed in three versions using the same business scenario and transaction data:
+
+| Version | Tools | Status |
 |---|---|---|
-| Version 1 | Excel & Power Query | Planned |
-| Version 2 | SQL | Planned |
-| Version 3 | Python Automation | Planned |
+| V1 | Excel & Power Query | Planned |
+| V2 | SQL | Planned |
+| V3 | Python | Planned |
 
-Planned deliverables:
+My focus is not only on identifying discrepancies, but also on understanding their possible causes, investigating exceptions, and designing appropriate financial controls.
 
-- Industry research and business case analysis
-- Business requirements documentation
-- Current-state and future-state process mapping
-- Transaction reconciliation
-- Exception investigation and root cause analysis
-- Financial controls and management reporting
-- System testing and validation
-
-### Project 02 — Programmable Payment Automation
+### 02 — Programmable Payment Automation
 
 **Status: Planned**
 
-Explore rule-based payment processing, automated approval workflows, payment validation, API integration, and financial controls.
+A future project exploring payment validation, approval workflows, automated business rules, and payment controls.
 
-## Project Development Methodology
+## Tools and Skills
 
-1. Research real-world financial industry challenges.
-2. Analyze public data and documented operational issues.
-3. Define business requirements and financial controls.
-4. Design practical technology solutions.
-5. Implement, test, and validate functionality.
-6. Evaluate business value and document limitations.
-7. Identify opportunities for continuous improvement.
+- Excel and Power Query
+- Financial reconciliation and exception management
+- Business requirements and process mapping
+- Financial controls and system testing
+- SQL and Python — currently learning
 
-## Related Portfolio
+## Related Work
 
-My complementary [AML & Financial Crime Portfolio](https://github.com/EvelynFinance/aml-practice-portfolio) focuses on financial crime analysis, AML/BSA knowledge, red flag identification, and SAR-style writing practice.
+[AML Practice Portfolio](https://github.com/EvelynFinance/aml-practice-portfolio)
 
-## Data Integrity & Professional Ethics
+## Data and Documentation
 
-Projects distinguish between public research data, simulated transaction records, verified findings, and proposed solutions.
-
-No confidential customer information or proprietary employer data is used. Simulated projects do not represent production system implementations or professional experience with specific U.S. payment networks.
-
-## Professional Interests
-
-Financial Operations | Payment Operations | Financial Systems Analysis | Financial Automation | Digital Finance | Financial Controls
+All projects will clearly identify their research sources, data assumptions, testing results, and limitations. No confidential customer information or proprietary employer data will be used.
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/minxizhangevelynwork/)
-
----
-
-Portfolio established: December 2026
-
-*Applying financial industry experience and modern technology to solve real-world financial business problems.*
