@@ -64,7 +64,10 @@ I plan to use the same baseline dataset in Excel, SQL, and Python so I can compa
 
 **Status:** Completed — December 2026
 
-[Download the Excel Workbook](./Payment_Reconciliation_V1_Excel.xlsx)
+[Download the Excel Workbook (.xlsx)](./Payment_Reconciliation_V1_Excel.xlsx?raw=true)
+
+Download and open the workbook in Microsoft Excel to explore the formulas, reconciliation results, exception log, financial controls, and test cases.
+
 
 ### Business Requirements
 
