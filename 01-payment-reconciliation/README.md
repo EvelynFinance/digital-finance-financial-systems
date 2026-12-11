@@ -138,6 +138,29 @@ Although the net difference is only $230, the gross absolute difference is $1,83
 
 This is why I included both metrics in the Control Summary.
 
+### Visual Demonstration
+
+The following screenshots show the reconciliation results, exception tracking, and financial control metrics using the simulated dataset.
+
+#### Reconciliation Results
+
+The reconciliation worksheet identifies seven matched transactions and four exceptions.
+
+![Reconciliation Results](./screenshot/reconciliation_results.png)
+
+#### Exception Log
+
+The Exception Log shows how I documented hypothetical root causes, proposed corrective actions, assigned owners, and tracked investigation status.
+
+![Exception Log](./screenshot/exception_log.png)
+
+#### Control Summary
+
+The Control Summary provides an overview of payment totals, reconciliation differences, match rate, and outstanding exceptions.
+
+![Control Summary](./screenshot/control_summary.png)
+
+
 ### Exception Management
 
 I created an Exception Log to track each discrepancy from identification through investigation and resolution.
