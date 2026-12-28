@@ -172,19 +172,19 @@ The following screenshots show the reconciliation results, exception tracking, a
 
 The reconciliation worksheet identifies seven matched transactions and four exceptions.
 
-<!-- Retain the original Reconciliation Results screenshot Markdown here. -->
+![Reconciliation Results](./screenshot/reconciliation_results.png)
 
 ### Exception Log
 
 The Exception Log shows how I documented hypothetical root causes, proposed corrective actions, assigned owners, and tracked investigation status.
 
-<!-- Retain the original Exception Log screenshot Markdown here. -->
+![Exception Log](./screenshot/exception_log.png)
 
 ### Control Summary
 
 The Control Summary provides an overview of payment totals, reconciliation differences, match rate, and outstanding exceptions.
 
-<!-- Retain the original Control Summary screenshot Markdown here. -->
+![Control Summary](./screenshot/control_summary.png)
 
 ## Exception Management
 
