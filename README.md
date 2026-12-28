@@ -26,9 +26,10 @@ This project explores payment processing problems such as missing transactions, 
 
 The objective is to develop a reconciliation workflow that identifies discrepancies, supports exception investigation, and improves financial controls.
 
-| Version | Tools | Status |
-|---------|-------|--------|
-| V1 | Excel | Initial prototype completed |
+| Version | Technology | Status |
+|---------|------------|--------|
+| V1 | Excel formulas | Completed |
+| V1 Enhancement | Power Query | Planned |
 | V2 | SQL | Planned |
 | V3 | Python | Planned |
 
