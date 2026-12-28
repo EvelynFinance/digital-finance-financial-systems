@@ -1,5 +1,25 @@
 # Payment Reconciliation & Exception Management
 
+## Project Overview
+
+This project demonstrates how payment reconciliation rules and financial controls can help identify transaction discrepancies and support exception investigation.
+
+Using simulated internal payment and external clearing records, I developed an Excel reconciliation prototype that identifies missing transactions, amount mismatches, and potential duplicate records.
+
+### Key Results
+
+- Reconciled 11 unique transaction IDs.
+- Identified 7 matched transactions and 4 exceptions.
+- Calculated a net reconciliation difference of $230 and a gross absolute difference of $1,830.
+- Documented and passed 9 manual test cases.
+- Developed an exception log to track investigation findings, corrective actions, ownership, and resolution status.
+
+**Tools:** Microsoft Excel
+
+**Status:** Excel prototype completed — December 2026
+
+**Data:** Simulated transaction records
+
 ## Background
 
 During my years in banking operations, reconciliation was an important part of my daily work. When transaction records did not match, I needed to investigate the differences, identify the cause, and take appropriate action.
