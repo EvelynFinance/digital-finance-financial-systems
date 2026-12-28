@@ -84,7 +84,7 @@ I plan to use the same baseline dataset in Excel, SQL, and Python so I can compa
 
 **Status: Completed — December 2026**
 
-[Open project files](./)
+[Download the Excel Workbook (.xlsx)](./Payment_Reconciliation_V1_Excel.xlsx?raw=true)
 
 <!-- Retain the original Excel workbook download link here. -->
 
